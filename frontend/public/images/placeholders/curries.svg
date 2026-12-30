@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <rect width="800" height="600" fill="#F2ECE1"/>
+  <!-- Copper Curry Handi -->
+  <circle cx="330" cy="300" r="165" fill="#1F4E5A"/>
+  <circle cx="330" cy="300" r="145" fill="#D16A2E"/>
+  <circle cx="330" cy="300" r="122" fill="#E07D3E"/>
+  <!-- Cream Swirl & Paneer/Chicken -->
+  <path d="M270,280 Q330,235 390,285 Q340,335 280,320" fill="none" stroke="#FAF7F2" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="315" cy="310" r="18" fill="#B85D32"/>
+  <circle cx="365" cy="275" r="16" fill="#B85D32"/>
+  <!-- Butter Naan Platter -->
+  <ellipse cx="565" cy="340" rx="115" ry="155" transform="rotate(15 565 340)" fill="#F3D9A4"/>
+  <ellipse cx="565" cy="340" rx="95" ry="130" transform="rotate(15 565 340)" fill="#F7E5BE"/>
+  <circle cx="545" cy="300" r="12" fill="#8C4A27" opacity="0.5"/>
+  <circle cx="585" cy="365" r="14" fill="#8C4A27" opacity="0.5"/>
+</svg>

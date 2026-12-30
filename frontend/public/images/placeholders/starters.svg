@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <rect width="800" height="600" fill="#F2ECE1"/>
+  <rect x="135" y="135" width="530" height="330" rx="165" fill="#1F4E5A"/>
+  <rect x="155" y="155" width="490" height="290" rx="145" fill="#FAF7F2"/>
+  <!-- Crispy Starters Pieces -->
+  <g fill="#B85D32">
+    <circle cx="310" cy="265" r="34"/>
+    <circle cx="395" cy="245" r="36"/>
+    <circle cx="485" cy="268" r="34"/>
+    <circle cx="345" cy="340" r="36"/>
+    <circle cx="445" cy="340" r="38"/>
+  </g>
+  <!-- Curry Leaves & Lemon -->
+  <g fill="#2E7D32">
+    <ellipse cx="350" cy="220" rx="14" ry="7" transform="rotate(-30 350 220)"/>
+    <ellipse cx="445" cy="225" rx="14" ry="7" transform="rotate(25 445 225)"/>
+    <ellipse cx="400" cy="380" rx="15" ry="7" transform="rotate(-10 400 380)"/>
+  </g>
+  <circle cx="560" cy="325" r="34" fill="#FBC02D"/>
+  <circle cx="560" cy="325" r="26" fill="#FFF176"/>
+</svg>

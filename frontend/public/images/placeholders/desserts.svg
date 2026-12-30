@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <rect width="800" height="600" fill="#EFE7D8"/>
+  <!-- Dessert Bowl -->
+  <circle cx="320" cy="320" r="155" fill="#1F4E5A"/>
+  <circle cx="320" cy="320" r="138" fill="#FAF7F2"/>
+  <circle cx="320" cy="320" r="112" fill="#F2C879" opacity="0.55"/>
+  <!-- Gulab Jamuns -->
+  <circle cx="285" cy="305" r="36" fill="#7D3518"/>
+  <circle cx="355" cy="315" r="36" fill="#8C3E1D"/>
+  <circle cx="315" cy="365" r="34" fill="#7D3518"/>
+  <!-- Vanilla Ice Cream Scoop -->
+  <circle cx="325" cy="255" r="34" fill="#FFFDF8"/>
+  <circle cx="325" cy="250" r="5" fill="#2E7D32"/>
+  <!-- Mint Refresher Beverage Glass -->
+  <rect x="520" y="170" width="130" height="270" rx="22" fill="#1F4E5A" opacity="0.85"/>
+  <rect x="532" y="215" width="106" height="210" rx="14" fill="#A5D6A7"/>
+  <circle cx="585" cy="260" r="16" fill="#FAF7F2" opacity="0.7"/>
+  <circle cx="565" cy="330" r="14" fill="#FAF7F2" opacity="0.7"/>
+  <line x1="605" y1="120" x2="585" y2="235" stroke="#B85D32" stroke-width="8" stroke-linecap="round"/>
+</svg>

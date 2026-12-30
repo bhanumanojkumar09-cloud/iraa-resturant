@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#14323B"/>
+      <stop offset="60%" stop-color="#1F4E5A"/>
+      <stop offset="100%" stop-color="#2E5F6B"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F6D198" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#B85D32" stop-opacity="0.1"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="720" fill="url(#sky)"/>
+  <!-- Sandstone Facade -->
+  <rect x="110" y="130" width="980" height="490" rx="8" fill="#EFE7D8"/>
+  <rect x="110" y="130" width="980" height="24" fill="#1F4E5A"/>
+  <!-- Architectural Moroccan-Teal & Wood Archways -->
+  <g transform="translate(175, 220)">
+    <path d="M0,400 L0,120 A110,110 0 0,1 220,120 L220,400 Z" fill="#1F4E5A"/>
+    <path d="M16,400 L16,125 A94,94 0 0,1 204,125 L204,400 Z" fill="url(#glow)"/>
+    <rect x="16" y="340" width="188" height="60" fill="#8C4A27" opacity="0.85"/>
+    <circle cx="110" cy="120" r="14" fill="#F8E2B8" opacity="0.9"/>
+  </g>
+  <g transform="translate(465, 195)">
+    <path d="M0,425 L0,145 A135,135 0 0,1 270,145 L270,425 Z" fill="#8C4A27"/>
+    <path d="M18,425 L18,148 A117,117 0 0,1 252,148 L252,425 Z" fill="#173D47"/>
+    <path d="M34,425 L34,154 A101,101 0 0,1 236,154 L236,425 Z" fill="url(#glow)"/>
+    <line x1="135" y1="154" x2="135" y2="425" stroke="#231F1D" stroke-width="5"/>
+    <circle cx="135" cy="95" r="18" fill="#FBE6BF"/>
+  </g>
+  <g transform="translate(805, 220)">
+    <path d="M0,400 L0,120 A110,110 0 0,1 220,120 L220,400 Z" fill="#1F4E5A"/>
+    <path d="M16,400 L16,125 A94,94 0 0,1 204,125 L204,400 Z" fill="url(#glow)"/>
+    <rect x="16" y="340" width="188" height="60" fill="#8C4A27" opacity="0.85"/>
+    <circle cx="110" cy="120" r="14" fill="#F8E2B8" opacity="0.9"/>
+  </g>
+  <!-- Facade Signage Plaque -->
+  <rect x="460" y="156" width="280" height="44" rx="6" fill="#231F1D"/>
+  <text x="600" y="185" font-family="Georgia, serif" font-size="24" font-weight="bold" letter-spacing="6" fill="#FAF7F2" text-anchor="middle">IRAA</text>
+  <!-- Warm Pavement & Planters -->
+  <rect x="0" y="620" width="1200" height="100" fill="#D9CEBC"/>
+  <rect x="145" y="575" width="44" height="45" rx="4" fill="#B85D32"/>
+  <circle cx="167" cy="560" r="24" fill="#2E6B4E"/>
+  <rect x="1011" y="575" width="44" height="45" rx="4" fill="#B85D32"/>
+  <circle cx="1033" cy="560" r="24" fill="#2E6B4E"/>
+</svg>

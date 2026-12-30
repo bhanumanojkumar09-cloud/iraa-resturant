@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <rect width="800" height="600" fill="#EFE7D8"/>
+  <!-- Large Arabian Mandi Sharing Thali -->
+  <circle cx="400" cy="300" r="230" fill="#8C4A27"/>
+  <circle cx="400" cy="300" r="214" fill="#FAF7F2"/>
+  <circle cx="400" cy="300" r="192" fill="#F2CB6B"/>
+  <circle cx="400" cy="300" r="165" fill="#F7DF9A"/>
+  <!-- Mandi Roasted Chicken / Meat Pieces -->
+  <ellipse cx="345" cy="285" rx="58" ry="38" transform="rotate(-18 345 285)" fill="#A84A24"/>
+  <ellipse cx="458" cy="295" rx="58" ry="38" transform="rotate(15 458 295)" fill="#963D1A"/>
+  <ellipse cx="402" cy="360" rx="52" ry="32" fill="#B85D32"/>
+  <!-- Cashews & Raisins -->
+  <circle cx="320" cy="220" r="7" fill="#FAF7F2"/>
+  <circle cx="480" cy="225" r="7" fill="#FAF7F2"/>
+  <circle cx="400" cy="215" r="6" fill="#4E342E"/>
+  <circle cx="435" cy="405" r="6" fill="#4E342E"/>
+  <!-- Tomato Dakos Bowl -->
+  <circle cx="150" cy="480" r="54" fill="#1F4E5A"/>
+  <circle cx="150" cy="480" r="44" fill="#C62828"/>
+  <!-- Garlic Mayo Bowl -->
+  <circle cx="650" cy="480" r="54" fill="#1F4E5A"/>
+  <circle cx="650" cy="480" r="44" fill="#FFFDF8"/>
+</svg>

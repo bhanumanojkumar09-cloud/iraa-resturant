@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+:root {
+  /* Extracted IRAA Restaurant Brand Palette (4-color core + neutral stone tones) */
+  --iraa-bg: #FAF7F2;           /* Warm Ivory Sandstone */
+  --iraa-surface: #FFFFFF;      /* Crisp Card Surface */
+  --iraa-surface-alt: #F2ECE1;  /* Soft Linen Neutral */
+  --iraa-border: #E4DBC9;       /* Subtle Stone Border */
+  --iraa-text: #231F1D;         /* Readable Espresso Charcoal */
+  --iraa-text-muted: #625A54;   /* Warm Slate Muted */
+  --iraa-primary: #1F4E5A;      /* Moroccan Slate Teal (Archways & Brand Highlight) */
+  --iraa-primary-hover: #173D47;
+  --iraa-accent: #B85D32;       /* Roasted Terracotta Spice (Specials & Warmth) */
+  --iraa-accent-soft: #F7EAE3;
+  --iraa-veg: #2E7D32;
+  --iraa-nonveg: #C62828;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    background-color: var(--iraa-bg);
+    color: var(--iraa-text);
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+  }
+
+  button, a {
+    transition: all 180ms ease;
+  }
+}
+
+/* Custom utility classes grounded in IRAA CSS variables */
+.bg-iraa-bg { background-color: var(--iraa-bg); }
+.bg-iraa-surface { background-color: var(--iraa-surface); }
+.bg-iraa-surface-alt { background-color: var(--iraa-surface-alt); }
+.bg-iraa-primary { background-color: var(--iraa-primary); }
+.hover\:bg-iraa-primary-hover:hover { background-color: var(--iraa-primary-hover); }
+.bg-iraa-accent { background-color: var(--iraa-accent); }
+.bg-iraa-accent-soft { background-color: var(--iraa-accent-soft); }
+
+.text-iraa-text { color: var(--iraa-text); }
+.text-iraa-muted { color: var(--iraa-text-muted); }
+.text-iraa-primary { color: var(--iraa-primary); }
+.text-iraa-accent { color: var(--iraa-accent); }
+
+.border-iraa-border { border-color: var(--iraa-border); }
+.border-iraa-primary { border-color: var(--iraa-primary); }
+
+/* Subtle arch motif reflecting IRAA's physical entrance architecture */
+.iraa-arch-top {
+  border-top-left-radius: 999px;
+  border-top-right-radius: 999px;
+}
+
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-up {
+  animation: fadeSlideUp 0.3s ease-out forwards;
+}

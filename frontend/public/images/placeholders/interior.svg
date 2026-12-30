@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720">
+  <rect width="1200" height="720" fill="#F2ECE1"/>
+  <!-- Ceiling & Ambient Lighting -->
+  <rect x="0" y="0" width="1200" height="110" fill="#231F1D"/>
+  <g fill="#F8DCA4">
+    <circle cx="240" cy="145" r="22" opacity="0.9"/>
+    <circle cx="600" cy="145" r="26" opacity="0.95"/>
+    <circle cx="960" cy="145" r="22" opacity="0.9"/>
+  </g>
+  <g stroke="#B85D32" stroke-width="3">
+    <line x1="240" y1="110" x2="240" y2="123"/>
+    <line x1="600" y1="110" x2="600" y2="119"/>
+    <line x1="960" y1="110" x2="960" y2="123"/>
+  </g>
+  <!-- Interior Arch Feature Wall -->
+  <path d="M120,560 L120,280 A120,120 0 0,1 360,280 L360,560 Z" fill="#1F4E5A"/>
+  <path d="M480,560 L480,260 A120,120 0 0,1 720,260 L720,560 Z" fill="#B85D32" opacity="0.92"/>
+  <path d="M840,560 L840,280 A120,120 0 0,1 1080,280 L1080,560 Z" fill="#1F4E5A"/>
+  <!-- Warm Wood Tables & Seating -->
+  <rect x="0" y="560" width="1200" height="160" fill="#E4DBC9"/>
+  <g transform="translate(155, 455)">
+    <rect x="20" y="45" width="170" height="16" rx="4" fill="#6F3C20"/>
+    <rect x="95" y="61" width="20" height="58" fill="#231F1D"/>
+    <rect x="0" y="65" width="42" height="55" rx="6" fill="#1F4E5A"/>
+    <rect x="168" y="65" width="42" height="55" rx="6" fill="#1F4E5A"/>
+    <ellipse cx="105" cy="40" rx="22" ry="6" fill="#FAF7F2"/>
+  </g>
+  <g transform="translate(495, 455)">
+    <rect x="20" y="45" width="170" height="16" rx="4" fill="#6F3C20"/>
+    <rect x="95" y="61" width="20" height="58" fill="#231F1D"/>
+    <rect x="0" y="65" width="42" height="55" rx="6" fill="#B85D32"/>
+    <rect x="168" y="65" width="42" height="55" rx="6" fill="#B85D32"/>
+    <ellipse cx="105" cy="40" rx="22" ry="6" fill="#FAF7F2"/>
+  </g>
+  <g transform="translate(835, 455)">
+    <rect x="20" y="45" width="170" height="16" rx="4" fill="#6F3C20"/>
+    <rect x="95" y="61" width="20" height="58" fill="#231F1D"/>
+    <rect x="0" y="65" width="42" height="55" rx="6" fill="#1F4E5A"/>
+    <rect x="168" y="65" width="42" height="55" rx="6" fill="#1F4E5A"/>
+    <ellipse cx="105" cy="40" rx="22" ry="6" fill="#FAF7F2"/>
+  </g>
+</svg>
