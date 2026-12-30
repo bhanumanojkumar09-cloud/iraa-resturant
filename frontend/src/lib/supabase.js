@@ -11,12 +11,18 @@ export const isSupabaseConfigured = Boolean(
     supabaseAnonKey.length > 20
 );
 
-// In local dev, route through Vite's /sb proxy (which resolves via 1.1.1.1/8.8.8.8)
+// Route through same-origin /sb proxy in local dev or on Vercel (*.vercel.app / VITE_USE_PROXY=true)
 // so PC and mobile browsers work even when Wi-Fi ISP DNS blocks *.supabase.co.
-const supabaseUrl =
-  import.meta.env.DEV && typeof window !== 'undefined' && isSupabaseConfigured
-    ? `${window.location.origin}/sb`
-    : directSupabaseUrl;
+const useSameOriginProxy =
+  typeof window !== 'undefined' &&
+  isSupabaseConfigured &&
+  (import.meta.env.DEV ||
+    window.location.hostname.endsWith('.vercel.app') ||
+    import.meta.env.VITE_USE_PROXY === 'true');
+
+const supabaseUrl = useSameOriginProxy
+  ? `${window.location.origin}/sb`
+  : directSupabaseUrl;
 
 export const supabase = isSupabaseConfigured
   ? createClient(supabaseUrl, supabaseAnonKey, {
